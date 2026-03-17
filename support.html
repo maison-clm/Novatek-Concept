@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — NovaTek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header blur">
+    <a class="logo" href="index.html" aria-label="Accueil NovaTek">
+      <img src="assets/logo-dark.png" alt="NovaTek" class="logo-img">
+    </a>
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a href="products.html">Produits</a>
+      <a href="offers.html">Offres</a>
+      <a class="active" href="support.html">Support</a>
+    </nav>
+    <div class="actions">
+      <button id="themeToggle" class="btn-ghost" aria-label="Changer de thème">🌓</button>
+      <a class="btn-primary" href="#contact">Contacter</a>
+    </div>
+  </header>
+
+  <main class="content content-narrow">
+    <div class="page-head">
+      <div>
+        <p class="eyebrow">Aide & contact</p>
+        <h1 class="page-title">Support NovaTek</h1>
+      </div>
+      <p class="page-subtitle">Une page support crédible pour compléter le site avec FAQ, formulaire et zone boutiques.</p>
+    </div>
+
+    <section id="faq" class="faq">
+      <details open>
+        <summary>Comment mettre à jour mon appareil NovaTek ?</summary>
+        <p>Va dans Réglages → Système → Mise à jour logicielle. Une batterie supérieure à 50% est recommandée.</p>
+      </details>
+      <details>
+        <summary>Comment demander une réparation ?</summary>
+        <p>Tu peux lancer un diagnostic depuis l’espace support ou prendre rendez-vous dans un atelier partenaire.</p>
+      </details>
+      <details>
+        <summary>Qu’en est-il des garanties ?</summary>
+        <p>Ce projet est fictif, mais la section simule une expérience support réaliste avec garantie et justificatif d’achat.</p>
+      </details>
+    </section>
+
+    <section id="contact" class="contact-grid">
+      <form class="card contact-form" onsubmit="event.preventDefault(); showToast('Message envoyé. Réponse fictive programmée ✨')">
+        <h2>Nous écrire</h2>
+        <label>Nom<input required type="text" placeholder="Ton nom" /></label>
+        <label>Email<input required type="email" placeholder="ton@email.com" /></label>
+        <label>Message<textarea required rows="5" placeholder="Dis-nous ton besoin…"></textarea></label>
+        <button class="btn-primary">Envoyer</button>
+      </form>
+      <article class="card info-card">
+        <h2>Boutiques</h2>
+        <p>Intègre plus tard une carte Leaflet ou MapLibre si tu veux pousser la version portfolio encore plus loin.</p>
+        <div class="placeholder-map">Carte interactive<br>à venir</div>
+      </article>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer compact">
+    <p class="legal">Support fictif — pensé pour enrichir la démo sans dépendances externes inutiles.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

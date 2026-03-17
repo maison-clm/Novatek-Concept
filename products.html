@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produits — NovaTek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header blur">
+    <a class="logo" href="index.html" aria-label="Accueil NovaTek">
+      <img src="assets/logo-dark.png" alt="NovaTek" class="logo-img">
+    </a>
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a class="active" href="products.html">Produits</a>
+      <a href="offers.html">Offres</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <div class="actions">
+      <button id="themeToggle" class="btn-ghost" aria-label="Changer de thème">🌓</button>
+      <a class="btn-primary" href="offers.html">Voir les offres</a>
+    </div>
+  </header>
+
+  <main class="content content-narrow">
+    <div class="page-head">
+      <div>
+        <p class="eyebrow">Catalogue</p>
+        <h1 class="page-title">Tous les produits</h1>
+      </div>
+      <p class="page-subtitle">Une sélection fictive complète pour montrer une vitrine e-commerce premium.</p>
+    </div>
+
+    <div class="filters card-soft">
+      <input id="search" type="search" placeholder="Rechercher un produit…" />
+      <div class="segmented" role="tablist" aria-label="Filtrer par catégorie">
+        <button class="seg active" data-cat="all">Tous</button>
+        <button class="seg" data-cat="phones">Smartphones</button>
+        <button class="seg" data-cat="tv">TV & Audio</button>
+        <button class="seg" data-cat="computing">Tablettes & PC</button>
+        <button class="seg" data-cat="wearables">Wearables</button>
+        <button class="seg" data-cat="home">Maison</button>
+      </div>
+    </div>
+
+    <section id="grid" class="product-grid"></section>
+  </main>
+
+  <footer class="site-footer compact">
+    <p class="legal">Catalogue fictif — démo front-end autonome et prête au déploiement.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    const PRODUCTS = [
+      { id: 1, cat: 'phones', name: 'Nova X1 Pro', price: 999, img: 'assets/products/nova-x1-pro.jpg' },
+      { id: 2, cat: 'phones', name: 'Nova Flip Air', price: 899, img: 'assets/products/nova-flip-air.jpg' },
+      { id: 3, cat: 'computing', name: 'Nova Tab Studio', price: 749, img: 'assets/products/nova-tab-studio.jpg' },
+      { id: 4, cat: 'computing', name: 'NovaBook Ultra', price: 1399, img: 'assets/products/nova-book-ultra.jpg' },
+      { id: 5, cat: 'wearables', name: 'Nova Watch One', price: 299, img: 'assets/products/nova-watch-one.jpg' },
+      { id: 6, cat: 'wearables', name: 'Nova Buds Pro', price: 149, img: 'assets/products/nova-buds-pro.jpg' },
+      { id: 7, cat: 'tv', name: 'NovaView OLED 65', price: 1799, img: 'assets/products/nova-view-oled.jpg' },
+      { id: 8, cat: 'home', name: 'Nova Home Hub', price: 249, img: 'assets/products/nova-home-hub.jpg' }
+    ];
+    initProductsPage(PRODUCTS);
+  </script>
+</body>
+</html>

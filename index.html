@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaTek — Premium Tech Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header blur">
+    <a class="logo" href="index.html" aria-label="Accueil NovaTek">
+      <img src="assets/logo-dark.png" alt="NovaTek" class="logo-img">
+    </a>
+    <nav class="nav">
+      <a class="active" href="index.html">Accueil</a>
+      <a href="products.html">Produits</a>
+      <a href="offers.html">Offres</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <div class="actions">
+      <button id="themeToggle" class="btn-ghost" aria-label="Changer de thème">🌓</button>
+      <a class="btn-primary" href="products.html">Explorer</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal visible">
+        <p class="eyebrow">Nouveau flagship</p>
+        <h1>Nova X1 Pro</h1>
+        <p class="subtitle">Un smartphone premium pensé pour la photo, la fluidité et une expérience plus élégante. Concept store fictif rebrandé pour portfolio.</p>
+        <div class="cta-row">
+          <a class="btn-primary" href="products.html#phones">Découvrir la gamme</a>
+          <button class="btn-ghost" data-scroll="#featured">Voir les univers</button>
+        </div>
+        <div class="configurator card-soft">
+          <img id="phoneImage" src="assets/hero-phone.png" alt="Nova X1 Pro" />
+          <div>
+            <p class="mini-label">Finitions</p>
+            <div class="swatches" role="group" aria-label="Choisir une finition">
+              <button class="swatch active" data-color="rose" style="--c:#d86aa2" aria-label="Rose Quartz"></button>
+              <button class="swatch" data-color="graphite" style="--c:#334155" aria-label="Graphite"></button>
+              <button class="swatch" data-color="silver" style="--c:#cbd5e1" aria-label="Silver Frost"></button>
+              <button class="swatch" data-color="violet" style="--c:#8b5cf6" aria-label="Violet Aura"></button>
+            </div>
+            <p class="config-text">Un simple configurateur visuel pour montrer le concept produit sans dépendre d’images externes.</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual reveal visible">
+        <div class="hero-panel">
+          <div class="hero-badge">AI Photo</div>
+          <div class="hero-badge">2 jours d’autonomie</div>
+          <div class="hero-badge">Écran 120 Hz</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="band reveal">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Sélection</p>
+          <h2>Univers NovaTek</h2>
+        </div>
+        <a class="link" href="products.html">Tout voir →</a>
+      </div>
+      <div class="rail four">
+        <article class="card-rail">
+          <img src="assets/products/nova-x1-pro.jpg" alt="Nova X1 Pro">
+          <h3>Smartphones</h3>
+          <p>Design premium et photo polyvalente.</p>
+        </article>
+        <article class="card-rail">
+          <img src="assets/products/nova-view-oled.jpg" alt="NovaView OLED">
+          <h3>TV & Audio</h3>
+          <p>Image contrastée et audio immersif.</p>
+        </article>
+        <article class="card-rail">
+          <img src="assets/products/nova-book-ultra.jpg" alt="NovaBook Ultra">
+          <h3>Tablettes & PC</h3>
+          <p>Productivité, création et mobilité.</p>
+        </article>
+        <article class="card-rail">
+          <img src="assets/products/nova-home-hub.jpg" alt="Nova Home Hub">
+          <h3>Maison connectée</h3>
+          <p>Objets pensés pour un quotidien simple.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band reveal">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Catégories</p>
+          <h2>Parcourir rapidement</h2>
+        </div>
+      </div>
+      <div class="cat-grid">
+        <a class="cat" href="products.html#phones">📱 Smartphones</a>
+        <a class="cat" href="products.html#tv">📺 TV & Audio</a>
+        <a class="cat" href="products.html#computing">💻 Tablettes & PC</a>
+        <a class="cat" href="products.html#wearables">⌚ Wearables</a>
+        <a class="cat" href="products.html#home">🏠 Maison connectée</a>
+        <a class="cat" href="offers.html">✨ Offres</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/logo-dark.png" alt="NovaTek" class="footer-logo">
+        <p>Concept de boutique tech fictive créé pour présentation portfolio.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <a href="products.html">Produits</a>
+        <a href="offers.html">Offres</a>
+        <a href="support.html">Support</a>
+      </div>
+      <div>
+        <h4>Univers</h4>
+        <a href="products.html#phones">Smartphones</a>
+        <a href="products.html#computing">Tablettes & PC</a>
+        <a href="products.html#home">Maison connectée</a>
+      </div>
+    </div>
+    <p class="legal">© 2026 NovaTek — Marque fictive conçue pour portfolio et démonstration front-end.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
